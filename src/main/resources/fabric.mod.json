@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cooldownclock",
+  "version": "${version}",
+  "name": "Cooldown Clock",
+  "description": "Displays the remaining item cooldown directly on hotbar slots.",
+  "icon": "assets/cooldownclock/icon.png",
+  "authors": ["KebabDev"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["cooldownclock.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

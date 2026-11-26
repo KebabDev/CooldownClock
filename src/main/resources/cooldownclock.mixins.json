@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.kebab.cooldownclock.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HudMixin",
+    "ItemCooldownsAccessor",
+    "CooldownInstanceAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
