@@ -1,5 +1,7 @@
 # Cooldown Clock
 
+<img align="right" width="128" src="src/main/resources/assets/cooldownclock/icon.png" alt="Cooldown Clock icon">
+
 Cooldown Clock adds a small countdown to hotbar items while they are on cooldown. The display uses the active cooldown state and shows tenths of a second below 10 seconds, then whole seconds for longer cooldowns.
 
 The mod is client-side and requires no Fabric API or configuration.
